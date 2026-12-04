@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-firestore
-  version: "2.34.1"
+  version: "2.34.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: d403b12375e4f68176bb638451417330a7a66d11c9cace98f7778109b884d9ab
+  sha256: 22cea1fe9fbc772ab6d329be97f37e1873de9fe0dbde37732c172ca114c6e1b1
 
 build:
   number: 0
